@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+redis
+validators
+apscheduler
+pydantic
+pydantic-settings
+psycopg2-binary

@@ -1,0 +1,41 @@
+replicaCount: 1
+
+image:
+  repository: url-shortener
+  tag: "v1"
+  pullPolicy: Never
+
+service:
+  type: NodePort
+  port: 8000
+
+serviceAccount:
+  create: false
+
+podAnnotations: {}
+podLabels: {}
+podSecurityContext: {}
+securityContext: {}
+resources: {}
+autoscaling:
+  enabled: false
+nodeSelector: {}
+tolerations: []
+affinity: {}
+volumes: []
+volumeMounts: []
+
+livenessProbe:
+  httpGet:
+    path: /
+    port: http
+readinessProbe:
+  httpGet:
+    path: /
+    port: http
+
+postgresql:
+  auth:
+    username: postgres
+    password: password
+    database: shortener
